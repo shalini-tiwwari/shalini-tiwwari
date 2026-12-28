@@ -1,18 +1,36 @@
 # Hi, I'm Shalini Tiwari 👋
 
-MCA '28 student at Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi | B.Sc. Computer Science college topper
+MCA '28 student at Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi, and a B.Sc. Computer Science college topper.
 
-Currently learning: React.js, full-stack development, AI integration and DSA
+I build practical software with a focus on clean problem-solving, full-stack development and AI integration.
 
-## Skills
+## 🎯 Internship objective
 
-C++ · C · Python · SQL · R · JavaScript · HTML · CSS · MySQL · DBMS
+I am seeking **software, full-stack or AI internships** in **Delhi NCR** (on-site or hybrid) and can **start immediately**.
 
-## Featured Project
+## 🛠️ Skills
 
-**[Cybercrime Trends in India (2020–2024)](https://github.com/suhani-okok/IT_CyberCrimeAnalysis)** — data analysis and visualisations in R using NCRB data, co-authored.
+| Area | Skills |
+| --- | --- |
+| Languages | C++, C, Python, SQL, R, JavaScript |
+| Web | HTML, CSS |
+| Databases & core CS | MySQL, DBMS, Data Structures, Operating Systems |
+| Frameworks & AI | FastAPI, AI Integration |
 
-## Connect
+## 🚀 Projects
 
-- LinkedIn: https://www.linkedin.com/in/shalini-tiwari-555042249
-- Email: tiwarishalini052@gmail.com
+| Project | Description | Tech | Status |
+| --- | --- | --- | --- |
+| [HireSense AI](https://github.com/shalini-tiwwari/HireSense-AI) | Job-based resume comparison and candidate ranking system | FastAPI, Python | Currently building |
+| [Cybercrime Trends in India (2020–2024)](https://github.com/suhani-okok/IT_CyberCrimeAnalysis) | Analysis of cybercrime trends in India using NCRB data (co-author) | R | — |
+
+## 📚 Currently learning
+
+- React
+- Full-stack development
+- Data Structures and Algorithms (DSA)
+
+## 🤝 Connect with me
+
+- LinkedIn: [Shalini Tiwari](https://www.linkedin.com/in/shalini-tiwari-555042249)
+- Email: [tiwarishalini052@gmail.com](mailto:tiwarishalini052@gmail.com)
