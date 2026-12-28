@@ -1,12 +1,23 @@
-- 👋 Hi, I’m @shalini-tiwwari
-- 👀 I’m interested in learning new tech tools
-- 🌱 I’m currently learning web development
-- 💞️ I’m looking to collaborate on projects on web development
-- 📫 How to reach me www.linkedin.com/in/shalini-tiwari-555042249
-- <br>
-just learning
+# Hi, I'm Shalini Tiwari 👋
 
-<!---
-shalini-tiwwari/shalini-tiwwari is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+MCA '28 student at Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi | B.Sc. Computer Science college topper
+
+Currently learning: React.js, full-stack development, AI integration and DSA
+
+## Skills
+
+Python · JavaScript · HTML · CSS · SQL · MySQL · R · DBMS
+
+## Featured Project
+
+**[Cybercrime Trends in India (2020–2024)](https://github.com/suhani-okok/IT_CyberCrimeAnalysis)** — data analysis and visualisations in R using NCRB data, co-authored.
+
+## In Progress
+
+- AI-powered price comparison platform
+- Web3 hackathon application
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/shalini-tiwari-555042249
+- Email: tiwarishalini052@gmail.com
