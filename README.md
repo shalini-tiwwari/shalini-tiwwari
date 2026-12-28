@@ -6,7 +6,7 @@ Currently learning: React.js, full-stack development, AI integration and DSA
 
 ## Skills
 
-Python · JavaScript · HTML · CSS · SQL · MySQL · R · DBMS
+C++ · C · Python · SQL · R · JavaScript · HTML · CSS · MySQL · DBMS
 
 ## Featured Project
 
