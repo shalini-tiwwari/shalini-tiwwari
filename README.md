@@ -34,4 +34,4 @@ I am seeking **software, full-stack or AI internships** in **Delhi NCR** (on-sit
 
 - LinkedIn: [Shalini Tiwari](https://www.linkedin.com/in/shalini-tiwari-555042249)
 - Email: [tiwarishalini052@gmail.com](mailto:tiwarishalini052@gmail.com)
-- Portfolio: [Shalini Tiwari Portfolio](https://muse.ai/s/shalini-tiwari-portfolio-xhxd6xycxt7vxexzz/jE6BVB3h9ysvqkFpZp7MtQMqpUy7dth_OdkcQ0aC-dU)
+- Portfolio: [Shalini Tiwari Portfolio](https://shalini-tiwwari.github.io)
